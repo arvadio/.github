@@ -1,1 +1,1 @@
-![Arvadio](banner(1).png)
+<img src="banner(2).png" alt="Arvadio" width="100%">
