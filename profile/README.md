@@ -12,7 +12,7 @@
   <p>
     <a href="https://arvadio.github.io/"><strong>Documentation</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/arvadio/arvadio.git"><strong>Repository</strong></a>
+    <a href="https://github.com/arvadio/arvadio"><strong>Repository</strong></a>
     &nbsp;·&nbsp;
     <a href="https://pypi.org/project/arvadio/"><strong>PyPI</strong></a>
     &nbsp;·&nbsp;
@@ -42,7 +42,7 @@ And if you're just here to explore, that's great too!
 
 ## Get involved
 
-- [Explore the source code](https://github.com/arvadio/arvadio.git)
+- [Explore the source code](https://github.com/arvadio/arvadio)
 - [Find something to work on](https://github.com/arvadio/arvadio/issues)
 - [Share ideas and start discussions](https://github.com/arvadio/arvadio/discussions)
 
