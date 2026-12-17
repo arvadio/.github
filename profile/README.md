@@ -24,24 +24,31 @@
 
 ## What we're building
 
-Arvadio started as a side project, mostly out of curiosity and a few problems I faced while building AI agents.
+We're building open-source tools for AI agent development. We started with interactive visualization and generative UI, and we're working towards better tools for agent testing, debugging and reliability.
 
-The first thing I worked on was the UI. But while building it, I kept coming across other problems around testing agents, debugging workflows and figuring out why an agent behaves differently than expected.
+There are a lot of interesting problems in this space that we'd love to explore with other developers.
 
-So the idea now is to build a toolkit around the whole agent development process, not just the UI.
+We want the community to have a say in what we build next, how we build it and what problems we focus on.
 
-There's still a lot of work to do, and some of the more interesting ideas haven't been built yet.
+## Be part of Arvadio
 
-## Want to work on this?
+Have something you've always wanted to build? A problem you think is worth solving? We'd love to hear about it.
 
-I'd really like to see what Arvadio could become with more developers involved.
+You don't have to wait for an issue to be assigned or a feature to appear on the roadmap. Start a discussion, propose an idea or experiment with something new.
 
-If you're working with AI agents, try it out sometime. I'm more interested in knowing what didn't work for you and what's missing than just hearing that it works.
+We're happy to have developers from different backgrounds and experience levels. If this is your first open-source contribution, we'd be glad to help you get started.
 
-Have an idea that isn't on the roadmap? Open a discussion. Found something poorly implemented? Feel free to point it out. Want to work on a feature? Let's talk about it.
+And if you're just here to explore, that's great too!
 
-And if you've never contributed to open source before, that's completely fine too.
+## Get involved
 
-Would be really cool to see people build things with Arvadio that I haven't even thought of yet.
+- [Explore the source code](https://github.com/arvadio/arvadio.git)
+- [Find something to work on](https://github.com/arvadio/arvadio/issues)
+- [Share ideas and start discussions](https://github.com/arvadio/arvadio/discussions)
 
-[Explore the code](https://github.com/arvadio/arvadio.git) · [Open an issue](https://github.com/arvadio/arvadio/issues) · [Start a discussion](https://github.com/arvadio/arvadio/discussions)
+---
+
+<div align="center">
+  <p><strong>Happy building! 💜</strong></p>
+  <sub>From the Arvadio community.</sub>
+</div>
